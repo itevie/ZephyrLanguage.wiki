@@ -9,3 +9,13 @@ let int a = 2; // Same as above, though explicitly defining the type and the var
 const a = 2; // Same as 1st but the variable can never be reassigned
 let int? a = 2; // Same as second, but it can be either null or int type
 ```
+
+## Using variables
+Variables can be used by just using their name somewhere else, for example, adding 2 numbers:
+
+```
+let a = 2;
+let b = 3;
+
+let c = a + b; // c = 5
+```
