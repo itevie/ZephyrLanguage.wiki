@@ -47,3 +47,7 @@ To register run:
 
 Usernames are alphanumeric (+ _) and 1-15 in length.  
 If the repository server is not the official one, use a random password for the password.  
+
+### Creating a new project
+
+Use `zephyr new` and it will guide you through creating a new project
