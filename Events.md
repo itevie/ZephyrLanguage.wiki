@@ -78,6 +78,7 @@ numberChange.calll(2);
 // Both will output:
 // 2
 // 3
+```
 
 ## Other methods:
 
