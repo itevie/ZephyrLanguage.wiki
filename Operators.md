@@ -40,7 +40,7 @@ List of them:
 `<` - Checks if the left is less than the right  
 `>=` - Checks if the left is greater than or equal to the right  
 `<=` - Checks if the left is less than or equal to the right  
-`<=>` - Multi compare:  
+`<=>` - Multi compare:
  - If left is greater, it returns 1  
  - If right is greater, it returns -1  
  - If they are the same, it returns 0  
@@ -80,23 +80,23 @@ a ??= 4; // a is still 3
 Logical operators turn both left and right into a truthy or falsy value, and then compares.
 
 `and` - Checks if both left AND right are truthy
- - 1 and 2
+ - 1 and 2  
 `or` - Checks if either left OR right OR both are truthy
  - true or false
- - true or true
+ - true or true  
 `!` - Not, converts the right to truthy if it is falsy and vice versa, this is a unary operator
  - !true == false
- - !1 == false
+ - !1 == false  
 `xor` - Exlusive not, checks if either left OR right but NOT both are truhy
  - true xor false
- - true xor true - bad
+ - true xor true - bad  
 
 # Other binary operators
 Binary operators are just operators which have a left and a right, comparison, some logical are all binary operators, but labelled differently.
 
-`??` - Coalesence operator, you have alrady seen this
-`>>` - Pipe operator, read the pipe page
-`->` - Casts a type to another type, on the left will be a value and on the right is a type, for example:
+`??` - Coalesence operator, you have alrady seen this  
+`>>` - Pipe operator, read the pipe page  
+`->` - Casts a type to another type, on the left will be a value and on the right is a type, for example:  
  - 12 -> string (returns "12")
  - 12 -> float (returns 12.0)
  - 3.1 -> int (returns 3)
@@ -111,7 +111,7 @@ These are operators that work with only one value, either left or right, dependi
 `++` - Appears at the end of a variable name or number, increases it by one
  - 1++ (2)
 `--` - Appears at the end of a variable name or number, decreases it by one
- - 1-- (0)
+ - 1-- (0)  
 
 
 # Ternary operator
