@@ -111,8 +111,10 @@ These are operators that work with only one value, either left or right, dependi
  - $"hello" (5)  
  - $[1, 2, 3] (3)  
  - $1..3 (3)  
+
 `++` - Appears at the end of a variable name or number, increases it by one  
  - 1++ (2)  
+
 `--` - Appears at the end of a variable name or number, decreases it by one  
  - 1-- (0)  
 
