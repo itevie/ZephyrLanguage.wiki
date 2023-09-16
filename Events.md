@@ -1,6 +1,6 @@
 Events work similarly to C#, you can create an event, other places in code can subscribe to it, and you can execute all the listeners with on call.
 
-*Try live example here [http://localhost:8000/?preset=events.zr&autorun](http://localhost:8000/?preset=events.zr&autorun)*
+*Try live example here [https://zephyr.itevie.repl.co/?preset=events.zr&autorun](https://zephyr.itevie.repl.co/?preset=events.zr&autorun)*
 
 To create an event:
 
