@@ -81,12 +81,15 @@ Logical operators turn both left and right into a truthy or falsy value, and the
 
 `and`: Checks if both left AND right are truthy  
  - 1 and 2  
+
 `or`: Checks if either left OR right OR both are truthy  
  - true or false  
  - true or true  
+
 `!`: Not, converts the right to truthy if it is falsy and vice versa, this is a unary operator  
  - !true == false  
  - !1 == false  
+
 `xor`: Exlusive not, checks if either left OR right but NOT both are truhy  
  - true xor false  
  - true xor true - bad  
