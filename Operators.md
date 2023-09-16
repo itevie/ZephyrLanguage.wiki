@@ -79,15 +79,15 @@ a ??= 4; // a is still 3
 # Logical operators
 Logical operators turn both left and right into a truthy or falsy value, and then compares.
 
-`and` - Checks if both left AND right are truthy  
+`and`: Checks if both left AND right are truthy  
  - 1 and 2  
-`or` - Checks if either left OR right OR both are truthy  
+`or`: Checks if either left OR right OR both are truthy  
  - true or false  
  - true or true  
-`!` - Not, converts the right to truthy if it is falsy and vice versa, this is a unary operator  
+`!`: Not, converts the right to truthy if it is falsy and vice versa, this is a unary operator  
  - !true == false  
  - !1 == false  
-`xor` - Exlusive not, checks if either left OR right but NOT both are truhy  
+`xor`: Exlusive not, checks if either left OR right but NOT both are truhy  
  - true xor false  
  - true xor true - bad  
 
