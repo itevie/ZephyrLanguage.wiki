@@ -38,3 +38,11 @@ func mul(num1, num2) {
 // The above code would be the exact same as
 console.writeLine(mul(add(1, 2), 3)); // Also logs: 9
 ```
+
+Using this method, it's a lot easier to understand, and how it works, is basically how you'd read it.
+
+1, add 2, multiply by 3, then log it to console
+
+Compared to:
+
+log the addition of 1 + 2 multiplied by 3
