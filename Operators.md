@@ -140,7 +140,8 @@ if a == 2 {
   b = true;
 else {
   b = false;
-}```
+}
+```
 
 # Range operator
 The range operator creates an enumerable list of numbers based on a start, optional step and an end.  
