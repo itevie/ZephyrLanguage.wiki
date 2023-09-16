@@ -34,16 +34,16 @@ Comparison operators do as what their name suggest, compare two examples, for ex
 
 List of them:
 
-`==` - Basic compare, checks if the two values are the same
-`!=` - Checks if the two values are NOT the same
-`>` - For numbers, checks if the left is greater than the the right
-`<` - Checks if the left is less than the right
-`>=` - Checks if the left is greater than or equal to the right
-`<=` - Checks if the left is less than or equal to the right
-`<=>` - Multi compare:
- - If left is greater, it returns 1
- - If right is greater, it returns -1
- - If they are the same, it returns 0
+`==` - Basic compare, checks if the two values are the same  
+`!=` - Checks if the two values are NOT the same  
+`>` - For numbers, checks if the left is greater than the the right  
+`<` - Checks if the left is less than the right  
+`>=` - Checks if the left is greater than or equal to the right  
+`<=` - Checks if the left is less than or equal to the right  
+`<=>` - Multi compare:  
+ - If left is greater, it returns 1  
+ - If right is greater, it returns -1  
+ - If they are the same, it returns 0  
 
 Examples:
 ```
