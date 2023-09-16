@@ -107,15 +107,15 @@ Binary operators are just operators which have a left and a right, comparison, s
 # Unary operators
 These are operators that work with only one value, either left or right, depending on the operator, this can change.
 
-`$` - Appears at the start of a value (array, string, enummerable), it gets the length of the value  
+`$`: Appears at the start of a value (array, string, enummerable), it gets the length of the value  
  - $"hello" (5)  
  - $[1, 2, 3] (3)  
  - $1..3 (3)  
 
-`++` - Appears at the end of a variable name or number, increases it by one  
+`++`: Appears at the end of a variable name or number, increases it by one  
  - 1++ (2)  
 
-`--` - Appears at the end of a variable name or number, decreases it by one  
+`--`: Appears at the end of a variable name or number, decreases it by one  
  - 1-- (0)  
 
 
