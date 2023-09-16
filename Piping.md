@@ -34,4 +34,7 @@ func mul(num1, num2) {
 1 >> add(2) >> mul(3) >> console.writeLine;
 
 // The result in this is: 9
+
+// The above code would be the exact same as
+console.writeLine(mul(add(1, 2), 3)); // Also logs: 9
 ```
